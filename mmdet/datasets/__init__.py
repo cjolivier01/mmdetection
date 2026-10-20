@@ -36,6 +36,7 @@ from .samplers import (
     TrackAspectRatioBatchSampler,
     TrackImgSampler,
 )
+from .scoreboard import CocoScoreboardDataset
 from .utils import get_loading_pipeline
 from .v3det import V3DetDataset
 from .voc import VOCDataset
@@ -48,7 +49,7 @@ __all__ = [
     'CityscapesDataset', 'LVISDataset', 'LVISV05Dataset', 'LVISV1Dataset',
     'WIDERFaceDataset', 'get_loading_pipeline', 'CocoPanopticDataset',
     "CocoIceRinkDataset", "CocoIceRink2Dataset", "CocoIceRinkPanoptic",
-    "CocoRinkLandmarksDataset",
+    "CocoRinkLandmarksDataset", "CocoScoreboardDataset",
     'MultiImageMixDataset', 'OpenImagesDataset', 'OpenImagesChallengeDataset',
     'AspectRatioBatchSampler', 'ClassAwareSampler', 'MultiSourceSampler',
     'GroupMultiSourceSampler', 'BaseDetDataset', 'CrowdHumanDataset',
