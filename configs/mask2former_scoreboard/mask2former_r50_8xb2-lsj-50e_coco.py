@@ -104,7 +104,7 @@ test_pipeline = [
 ]
 
 dataset_type = "CocoScoreboardDataset"
-data_root = "data/Scoreboard/"
+data_root = "data/scoreboard/"
 
 # Measured on a 24 GB 4090: 2048x768 at bs=2 reports 14.0 GB peak alloc and
 # runs at 0.43 s/iter, so the full 20k schedule is about 2.5 hours.
